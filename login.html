@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="login.css">
+    <link rel="icon" href="icon2.png">
+    <title>Mery Travel | Sign In</title>
+</head>
+
+<body data-page="login">
+    <header class="site-header page-header--login">
+        <nav class="site-nav">
+            <a class="brand" href="index.html">
+                <img src="logo-white.png" alt="Mery Travel logo">
+                <div>
+                    <span class="brand__title">Journeys by Mery</span>
+                    <span class="brand__subtitle">Journeys with heart</span>
+                </div>
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu"
+                aria-label="Open navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-panel" id="site-menu">
+                <a class="nav-link" href="index.html">Home</a>
+                <a class="nav-link" href="booking.html">Booking</a>
+                <a class="nav-link" href="contact.html">Contact Us</a>
+                <a class="nav-link" href="gallery.html">Gallery</a>
+                <a class="nav-link nav-cta is-active" href="login.html">Sign In</a>
+            </div>
+        </nav>
+
+        <section class="hero hero--page">
+            <div class="hero__copy">
+                <p class="eyebrow">Member access</p>
+                <h1>Pick up your travel plans right where you left them.</h1>
+                <p class="hero__lead">Review saved preferences, continue booking, and keep your next adventure moving
+                    forward — with less repetition and more ease.</p>
+                <div class="hero__actions">
+                    <a class="primary-button" href="#login-form">Open sign in</a>
+                    <a class="secondary-button" href="booking.html">See packages</a>
+                </div>
+            </div>
+
+            <div class="auth-hero-card">
+                <p class="eyebrow">Member preview</p>
+                <h2 id="login-clock">Loading local time...</h2>
+                <!-- <p id="login-tip">Syncing travel tips for returning members.</p> -->
+            </div>
+        </section>
+    </header>
+
+    <main>
+        <section class="section auth-layout">
+            <form class="form-card" id="login-form" novalidate>
+                <h3>Sign in to your account</h3>
+                <p>Use a strong password and choose remember me if this is your personal device.</p>
+
+                <div class="field">
+                    <label for="login-email">Email</label>
+                    <input id="login-email" name="login-email" type="email" placeholder="name@example.com" required>
+                </div>
+
+                <div class="field">
+                    <label for="login-password">Password</label>
+                    <input id="login-password" name="login-password" type="password" placeholder="Enter your password" required>
+                </div>
+
+                <div class="password-meter">
+                    <span>Password strength</span>
+                    <div class="meter-bar">
+                        <span class="meter-fill" id="strength-fill"></span>
+                    </div>
+                    <p id="strength-text">Strength will appear here as you type.</p>
+                </div>
+
+                <label class="inline-option">
+                    <input id="remember-me" name="remember-me" type="checkbox">
+                    Remember me on this device
+                </label>
+
+                <button class="primary-button" type="submit">Sign in</button>
+                <p class="form-feedback" id="login-feedback"></p>
+            </form>
+
+            <div class="feature-list">
+                <article class="perks-card">
+                    <h3>Member perks</h3><br>
+                    <div class="perk-list">
+                        <article class="surface-card">
+                            <strong>Saved routes</strong><br>
+                            <span>Keep your favorite destinations close and return to them without starting over.</span>
+                        </article>
+                        <article class="surface-card">
+                            <strong>Faster booking</strong><br>
+                            <span>Use stored traveler preferences to move through the booking page more quickly.</span>
+                        </article>
+                        <article class="surface-card">
+                            <strong>Travel notes</strong><br>
+                            <span>Hold onto room preferences, celebration details, and planning reminders in one place.</span>
+                        </article>
+                    </div>
+                </article>
+                
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__inner">
+            <p>Sign in to keep your favorite routes and booking details close by.</p>
+            <div class="footer__links">
+                <a href="index.html">Home</a>
+                <a href="booking.html">Booking</a>
+                <a href="contact.html">Contact Us</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="login.html">Sign In</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="login.js"></script>
+</body>
+
+</html>

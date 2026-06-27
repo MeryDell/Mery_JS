@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="contact.css">
+    <link rel="icon" href="icon.png">
+    <title>Mery Travel | Contact Us</title>
+</head>
+
+<body data-page="contact">
+    <header class="site-header page-header--contact">
+        <nav class="site-nav">
+            <a class="brand" href="index.html">
+                <img src="logo-color.png" alt="Mery Travel logo">
+                <div>
+                    <span class="brand__title">Journeys by Mery</span>
+                    <span class="brand__subtitle">Journeys with heart</span>
+                </div>
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu"
+                aria-label="Open navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-panel" id="site-menu">
+                <a class="nav-link" href="index.html">Home</a>
+                <a class="nav-link" href="booking.html">Booking</a>
+                <a class="nav-link is-active" href="contact.html">Contact Us</a>
+                <a class="nav-link" href="gallery.html">Gallery</a>
+                <a class="nav-link nav-cta" href="login.html">Sign In</a>
+            </div>
+        </nav>
+
+        <section class="hero hero--page">
+            <div class="hero__copy">
+                <p class="eyebrow">Contact us</p>
+                <h1>Connect with the team that designs your journey together with you.</h1>
+                <p class="hero__lead">Ask about timing, destination ideas, group travel, or a route you already have in
+                    mind — the first conversation is always simple and practical.</p>
+                <div class="hero__actions">
+                    <a class="primary-button" href="#contact-form">Send a message</a>
+                    <a class="secondary-button" href="booking.html">Go to booking</a>
+                </div>
+            </div>
+
+            <div class="glass-card">
+                <p class="eyebrow">Support window</p>
+                <h2 id="support-status">Checking team status...</h2>
+                <p id="support-note">Preparing your live support details.</p>
+                <div class="clock-grid" id="office-clocks"></div>
+                <ul class="support-meta">
+                    <li><span>Your browser language</span><strong id="locale-note">Loading...</strong></li>
+                    <li><span>Connection status</span><strong id="online-status">Checking...</strong></li>
+                </ul>
+            </div>
+        </section>
+    </header>
+
+    <main>
+        <section class="section contact-layout">
+            <form class="form-card" id="contact-form" novalidate>
+                <h3>Send a message</h3>
+                <p>Pick a quick subject or write your own. The form keeps everything lightweight and travel-focused.</p>
+
+                <div class="subject-buttons" id="subject-buttons"></div>
+
+                <div class="field-row">
+                    <div class="field">
+                        <label for="contact-name">Name</label>
+                        <input id="contact-name" name="contact-name" type="text" placeholder="Your name" required>
+                    </div>
+                    <div class="field">
+                        <label for="contact-email">Email</label>
+                        <input id="contact-email" name="contact-email" type="email" placeholder="name@example.com" required>
+                    </div>
+                </div>
+
+                <div class="field-row">
+                    <div class="field">
+                        <label for="contact-phone">Phone</label>
+                        <input id="contact-phone" name="contact-phone" type="tel" placeholder="+1 555 000 1234">
+                    </div>
+                    <div class="field">
+                        <label for="contact-subject">Subject</label>
+                        <input id="contact-subject" name="contact-subject" type="text" placeholder="How can we help?" required>
+                    </div>
+                </div>
+
+                <div class="field">
+                    <label for="contact-message">Message</label>
+                    <textarea id="contact-message" name="contact-message" required
+                        placeholder="Tell us where you want to go, when, and what matters most to you."></textarea>
+                </div>
+
+                <button class="primary-button" type="submit">Send message</button>
+                <p class="form-feedback" id="contact-feedback"></p>
+            </form>
+
+            <div class="feature-list">
+                <article class="contact-card">
+                    <h3>Visit the planning lounge</h3>
+                    <p>Monday to Friday, 09:00 to 18:00. Weekend replies are still handled for urgent departures and
+                        time-sensitive changes.</p>
+                    <div class="contact-line">
+                        <span>Email</span>
+                        <strong>hello@merytravel.com</strong>
+                    </div>
+                    <div class="contact-line">
+                        <span>Phone</span>
+                        <strong>+1 (555) 410-7788</strong>
+                    </div>
+                </article>
+
+                <article class="contact-card">
+                    <h3>Start with the essentials</h3>
+                    <p>Send your dates, destination ideas, rough budget, and who is traveling. We use that to suggest
+                        the clearest next step.</p>
+                    <div class="contact-line">
+                        <span>Fastest help</span>
+                        <strong>Booking changes</strong>
+                    </div>
+                    <div class="contact-line">
+                        <span>Best for inspiration</span>
+                        <strong>Custom routes</strong>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__inner">
+            <p>We are here to make the first step into planning feel easy.</p>
+            <div class="footer__links">
+                <a href="index.html">Home</a>
+                <a href="booking.html">Booking</a>
+                <a href="contact.html">Contact Us</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="login.html">Sign In</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="contact.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="booking.css">
+    <link rel="icon" href="icon.png">
+    <title>Mery Travel | Booking</title>
+</head>
+
+<body data-page="booking">
+    <header class="site-header page-header--booking">
+        <nav class="site-nav">
+            <a class="brand" href="index.html">
+                <img src="logo-color.png" alt="Mery Travel logo">
+                <div>
+                    <span class="brand__title">Journeys by Mery</span>
+                    <span class="brand__subtitle">Journeys with heart</span>
+                </div>
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu"
+                aria-label="Open navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-panel" id="site-menu">
+                <a class="nav-link" href="index.html">Home</a>
+                <a class="nav-link is-active" href="booking.html">Booking</a>
+                <a class="nav-link" href="contact.html">Contact Us</a>
+                <a class="nav-link" href="gallery.html">Gallery</a>
+                <a class="nav-link nav-cta" href="login.html">Sign In</a>
+            </div>
+        </nav>
+
+        <section class="hero hero--page">
+            <div class="hero__copy">
+                <p class="eyebrow">Booking studio</p>
+                <h1>Design your journey with live pricing and flexible choices.</h1>
+                <p class="hero__lead">Pick your travel style, add the extras you love, and watch your booking summary
+                    update instantly — all before you confirm.</p>
+                <div class="hero__actions">
+                    <a class="primary-button" href="#booking-form">Open form</a>
+                    <a class="secondary-button" href="contact.html">Need help first?</a>
+                </div>
+            </div>
+
+            <div class="booking-highlights glass-card">
+                <p class="eyebrow">Smart estimator</p>
+                <h2 id="quote-amount">$0</h2>
+                <p id="quote-summary">Choose a package to preview your estimated trip total.</p>
+                <div class="booking-badges" id="booking-badges"></div>
+            </div>
+        </section>
+    </header>
+
+    <main>
+        <!-- SECTION 1 -->
+        <section class="section">
+            <div class="section-heading">
+                <p class="eyebrow">Signature packages</p>
+                <h2>Browse inspiring routes before you commit.</h2>
+            </div>
+
+            <div class="filter-bar" id="filter-bar">
+                <button class="filter-chip is-active" type="button" data-filter="all">All trips</button>
+                <button class="filter-chip" type="button" data-filter="coast">Coast</button>
+                <button class="filter-chip" type="button" data-filter="city">City</button>
+                <button class="filter-chip" type="button" data-filter="culture">Culture</button>
+            </div>
+
+            <div class="package-grid" id="package-grid"></div>
+        </section>
+        <!-- SECTION 2 -->
+        <section class="section booking-layout" id="booking-section">
+            <form class="form-card" id="booking-form" novalidate>
+                <h3>Reserve your preferred route</h3>
+                <p>Fill in the basics and the summary panel will keep pace with your choices.</p>
+
+                <div class="field-row">
+                    <div class="field">
+                        <label for="full-name">Full name</label>
+                        <input id="full-name" name="full-name" type="text" placeholder="Traveler name" required>
+                    </div>
+                    <div class="field">
+                        <label for="email">Email</label>
+                        <input id="email" name="email" type="email" placeholder="name@example.com" required>
+                    </div>
+                </div>
+
+                <div class="field-row">
+                    <div class="field">
+                        <label for="package-select">Travel package</label>
+                        <select id="package-select" name="package-select"></select>
+                    </div>
+                    <div class="field">
+                        <label for="departure-date">Departure date</label>
+                        <input id="departure-date" name="departure-date" type="date" required>
+                    </div>
+                </div>
+
+                <div class="field-row">
+                    <div class="field">
+                        <label for="travelers">Travelers</label>
+                        <input id="travelers" name="travelers" type="number" min="1" max="8" value="2" required>
+                    </div>
+                    <div class="field">
+                        <label for="room-type">Room type</label>
+                        <select id="room-type" name="room-type">
+                            <option value="classic">Classic room</option>
+                            <option value="suite">Suite upgrade</option>
+                            <option value="villa">Private villa</option>
+                        </select>
+                    </div>
+                </div>
+
+                <fieldset class="checkbox-group">
+                    <legend>Extras</legend>
+                    <div class="checkbox-options">
+                        <label><input type="checkbox" name="extras" value="guide"> Private guide</label>
+                        <label><input type="checkbox" name="extras" value="transfer"> Airport transfer</label>
+                        <label><input type="checkbox" name="extras" value="photo"> Photo session</label>
+                    </div>
+                </fieldset>
+
+                <div class="field">
+                    <label for="notes">Notes</label>
+                    <textarea id="notes" name="notes"
+                        placeholder="Tell us about your travel style or special plans."></textarea>
+                </div>
+
+                <button class="primary-button" type="submit">Reserve my trip</button>
+                <p class="form-feedback" id="booking-feedback"></p>
+            </form>
+
+            <aside class="summary-card">
+                <p class="eyebrow">Live booking summary</p>
+                <h3>Trip snapshot</h3>
+                <ul class="summary-list" id="booking-summary"></ul>
+            </aside>
+        </section>
+    </main>
+
+    <div class="toast" id="booking-toast" role="status" aria-live="polite"></div>
+    <!-- Footer  -->
+    <footer class="footer">
+        <div class="footer__inner">
+            <p>Confident planning starts with clear choices and visible pricing.</p>
+            <div class="footer__links">
+                <a href="index.html">Home</a>
+                <a href="booking.html">Booking</a>
+                <a href="contact.html">Contact Us</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="login.html">Sign In</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="booking.js"></script>
+</body>
+
+</html>

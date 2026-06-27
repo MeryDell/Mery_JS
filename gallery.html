@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="gallery.css">
+    <link rel="icon" href="icon.png">
+    <title>Mery Travel | Gallery</title>
+</head>
+
+<body data-page="gallery">
+    <header class="site-header page-header--gallery">
+        <nav class="site-nav">
+            <a class="brand" href="index.html">
+                <img src="logo-color.png" alt="Mery Travel logo">
+                <div>
+                    <span class="brand__title">Journeys by Mery</span>
+                    <span class="brand__subtitle">Journeys with heart</span>
+                </div>
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu"
+                aria-label="Open navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-panel" id="site-menu">
+                <a class="nav-link" href="index.html">Home</a>
+                <a class="nav-link" href="booking.html">Booking</a>
+                <a class="nav-link" href="contact.html">Contact Us</a>
+                <a class="nav-link is-active" href="gallery.html">Gallery</a>
+                <a class="nav-link nav-cta" href="login.html">Sign In</a>
+            </div>
+        </nav>
+        <section class="hero hero--page">
+            <div class="hero__copy">
+                <p class="eyebrow">Travel gallery</p>
+                <h1>Discover destinations through our own journeys.</h1>
+                <p class="hero__lead">Browse by country, then explore beach scenes, city moments, mountain air, and
+                    culture-filled routes — a curated archive of real travel memories.</p>
+                <div class="hero__actions">
+                    <a class="primary-button" href="#country-library">Open collection</a>
+                    <a class="secondary-button" href="travel.html">Back to home</a>
+                </div>
+            </div>
+
+            <div class="glass-card gallery-hero-card">
+                <!-- <span class="hero__tag">Selected destination</span> -->
+                <h2 id="gallery-feature-title">Loading destination...</h2>
+                <!-- <p id="gallery-feature-copy">Preparing your gallery archive.</p> -->
+                <!-- <div class="hero__chips" id="gallery-feature-tags"></div> -->
+                <div class="gallery-hero-stats">
+                    <!-- <div class="gallery-stat">
+                        <span>Countries</span>
+                        <strong id="gallery-country-count">0</strong>
+                    </div>
+                    <div class="gallery-stat">
+                        <span>Photos</span>
+                        <strong id="gallery-photo-count">0</strong>
+                    </div> -->
+                </div>
+            </div>
+        </section>
+    </header>
+
+    <main>
+        <section class="section country-library" id="country-library">
+            <div class="section-heading">
+                <p class="eyebrow">Destinations</p>
+                <h2>Choose a country to open its photo collection.</h2>
+                <p>This page starts with countries only. When someone clicks a country, the gallery below opens with
+                    that destination's images.</p>
+            </div>
+            <div class="country-grid" id="country-grid"></div>
+        </section>
+
+        <section class="section gallery-layout is-hidden" id="gallery-wall">
+            <div class="gallery-sidebar">
+                <div class="section-heading">
+                    <p class="eyebrow">Refine collection</p>
+                    <h2 id="gallery-sidebar-title">Choose a travel mood.</h2>
+                    <!-- <p id="gallery-sidebar-copy">Use the filters to move between beach escapes, city scenes, nature routes, culture-led moments, and luxury stays.</p> -->
+                </div>
+                <div class="button-row">
+                    <button class="ghost-button" id="back-to-countries" type="button">Back to countries</button>
+                </div>
+                <div class="country-spotlight">
+                    <div>
+                        <!-- <p class="eyebrow">Open folder</p> -->
+                        <h3 id="selected-country-name">Loading...</h3>
+                    </div>
+                    <p id="selected-country-description">Loading destination details...</p>
+                    <div class="summary-list">
+                        <!-- <li><span>Photos in folder</span><strong id="selected-country-total">0</strong></li>
+                        <li><span>Visible now</span><strong id="selected-country-visible">0</strong></li> -->
+                    </div>
+                </div>
+                <!-- <div class="filter-bar filter-bar--vertical" id="gallery-filters"></div> -->
+                <div class="gallery-details-card">
+                    <p class="eyebrow">Selected photo</p>
+                    <h3 id="selected-photo-title">Loading...</h3>
+                    <!-- <p id="selected-photo-description">Loading description...</p> -->
+                    <div class="summary-list">
+                        <li><span>Country</span><strong id="selected-photo-location">-</strong></li>
+                    </div>
+                    <div class="button-row">
+                        <button class="ghost-button" id="prev-photo" type="button">Previous</button>
+                        <button class="primary-button" id="next-photo" type="button">Next</button>
+                    </div>
+                    <div class="button-row">
+                        <button class="secondary-button secondary-button--dark" id="open-lightbox" type="button">Open
+                            Large View</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-main">
+                <article class="gallery-feature-frame" id="feature-frame">
+                    <div class="gallery-feature-image" id="feature-image"></div>
+                </article>
+                <!-- <div class="gallery-collection-head">
+                    <div>
+                        <p class="eyebrow">Now viewing</p>
+                        <h3 id="gallery-collection-title">Collection</h3>
+                    </div>
+                    <span class="collection-badge" id="gallery-collection-count">0 photos</span>
+                </div> -->
+                <div class="gallery-thumb-grid" id="gallery-thumb-grid"></div>
+            </div>
+        </section>
+    </main>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+        <button class="lightbox__close" id="close-lightbox" type="button" aria-label="Close large image">Close</button>
+        <div class="lightbox__panel">
+            <div class="lightbox__image" id="lightbox-image"></div>
+            <div class="lightbox__copy">
+                <strong id="lightbox-title">Photo title</strong>
+                <span id="lightbox-location">Photo location</span>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer__inner">
+            <p>See the mood of the journey before you even start packing.</p>
+            <div class="footer__links">
+                <a href="index.html">Home</a>
+                <a href="booking.html">Booking</a>
+                <a href="contact.html">Contact Us</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="login.html">Sign In</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="gallery.js"></script>
+</body>
+
+</html>

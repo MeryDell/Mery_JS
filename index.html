@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="icon.png">
+    <title>Mery Travel | Home</title>
+</head>
+
+<body data-page="home">
+    <header class="site-header">
+        <nav class="site-nav">
+            <a class="brand" href="index.html">
+                <img src="logo-color.png" alt="Mery Travel logo">
+                <div>
+                    <span class="brand__title">Journeys by Mery</span>
+                    <span class="brand__subtitle">Journeys with heart</span>
+                </div>
+            </a>
+<!-- For phone -->
+            <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu"
+                aria-label="Open navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+<!-- For phone -->
+            <div class="nav-panel" id="site-menu">
+                <a class="nav-link is-active" href="index.html">Home</a>
+                <a class="nav-link" href="booking.html">Booking</a>
+                <a class="nav-link" href="contact.html">Contact Us</a>
+                <a class="nav-link" href="gallery.html">Gallery</a>
+                <a class="nav-link nav-cta" href="login.html">Sign In</a>
+            </div>
+        </nav>
+
+        <section class="hero hero--home">
+            <div class="hero__copy">
+                <p class="eyebrow">Curated adventures across sea, city, and sky</p>
+                <h1>From sea to sky, your dream trip begins here </h1>
+                <p class="hero__lead"> Step in, the journey awaits.</p>
+                <div class="hero__actions">
+                    <a class="primary-button" href="booking.html">Start Booking</a>
+                    <a class="secondary-button" href="#featured-journeys">See Journeys</a>
+                </div>
+
+                <div class="hero__meta">
+                    <article class="mini-stat">
+                        <strong>33+ journeys </strong>
+                        <span>designed to match the rhythm of the seasons</span>
+                    </article>
+                    <article class="mini-stat">
+                        <strong>91% return rate</strong>
+                        <span>travelers trust our custom itineraries</span>
+                    </article>
+                    <article class="mini-stat">
+                        <strong id="device-status">Plan anywhere</strong>
+                        <span>Adventures await — take the first step.</span>
+                    </article>
+                </div>
+            </div>
+    <!-- With JS function -->
+            <div class="hero__visual glass-card">
+                <span class="hero__tag">Featured escape</span>
+                <h2 id="hero-destination">Loading destination...</h2>
+                <p id="hero-description">Preparing your next inspiring route.</p>
+            </div>
+        </section>
+    </header>
+
+
+
+    <main>
+        <!-- SECTION 1 -->
+        <section class="section intro-band">
+            <div class="section-heading">
+                <p class="eyebrow">Travel design</p>
+                <h2>Every great journey needs both creativity and structure.</h2>
+                <p>We craft routes with , smart timing, and authentic local flavor — so your trip feels inspiring,
+                    effortless, and truly unforgettable.</p>
+            
+          <div class="intro-split">
+            <div class="card-grid">
+                <article class="surface-card">
+                    <strong>Flexible timing</strong>
+                    <span>From early flights to late check-ins, every detail is planned with your rhythm in mind.</span>
+                </article>
+                <article class="surface-card">
+                    <strong>Local texture</strong>
+                    <span>Hidden stays, neighborhood walks, and authentic small-group experiences — moments that turn
+                        travel into lasting memories.</span>
+                </article>
+            </div>
+            </div>
+            </div>
+            <div class="img_office">
+                    <img src="PixVerse_Image_Effect_prompt_A slow, cinematic.jpg" width="300px" height="400px" >
+            </div>
+        
+    
+        </section>
+
+        <!-- SECTION 2 -->
+        <section class="section" id="featured-journeys">
+            <div class="section-heading">
+                <p class="eyebrow">Featured journeys</p>
+                <h2>Routes designed for every kind of traveler.</h2>
+                <p>From city explorers to seaside dreamers, each journey is crafted to grow with you — inspiring,
+                    flexible, and ready to expand as your world does.</p>
+            </div>
+            <div class="card-grid">
+                <article class="destination-card">
+                    <h3>Kazbegi Mountain Horizon itinerary</h3>
+                    <p>Dramatic peaks, Gergeti Trinity Church, and clean mountain air for one of Georgia’s most famous scenic escapes.</p>
+                    <div class="chip-row">
+                        <span class="chip">Kazbegi</span>
+                        <span class="chip">Mountain views</span>
+                        <span class="chip">Nature stay</span>
+                    </div>
+                    <div class="price-row">
+                        <span>6 nights</span>
+                        <strong>$1690</strong>
+                    </div>
+                </article>
+                <article class="destination-card">
+                    <h3>Echmiadzin Spiritual Path itinerary</h3>
+                    <p>Sacred cathedrals, ancient stone carvings, and the timeless spirituality of Armenia’s heartland.</p>
+                    <div class="chip-row">
+                        <span class="chip">Echmiadzin Cathedral</span>
+                        <span class="chip">Historic monasteries</span>
+                        <span class="chip">Spiritual heritage</span>
+                    </div>
+                    <div class="price-row">
+                        <span>4 nights</span>
+                        <strong>$1320</strong>
+                    </div>
+                </article>
+                <article class="destination-card">
+                    <h3>Barcelona Mediterranean Glow itinerary</h3>
+                    <p>Gaudí’s masterpieces, seaside promenades, and vibrant Catalan nights in Spain’s most iconic coastal city.</p>
+                    <div class="chip-row">
+                        <span class="chip">Sagrada Familia</span>
+                        <span class="chip">Beach walks</span>
+                        <span class="chip">Tapas evenings</span>
+                    </div>
+                    <div class="price-row">
+                        <span>5 nights</span>
+                        <strong>$1890</strong>
+                    </div>
+                </article>
+                <article class="destination-card">
+                    <h3>Paris Eiffel Glow itinerary</h3>
+                    <p>Iconic boulevards, Seine-side evenings, and the timeless Paris atmosphere travelers dream about first.</p>
+                    <div class="chip-row">
+                        <span class="chip">Eiffel Tower</span>
+                        <span class="chip">Seine walks</span>
+                        <span class="chip">Paris nights</span>
+                    </div>
+                    <div class="price-row">
+                        <span>5 nights</span>
+                        <strong>$2190</strong>
+                    </div>
+                </article>
+                <article class="destination-card">
+                    <h3>Rome Colosseum Story itinerary</h3>
+                    <p>Ancient landmarks, piazza dinners, and a classic European route built around one of the world's most famous cities.</p>
+                    <div class="chip-row">
+                        <span class="chip">Colosseum</span>
+                        <span class="chip">Historic center</span>
+                        <span class="chip">Italian evenings</span>
+                    </div>
+                    <div class="price-row">
+                        <span>6 nights</span>
+                        <strong>$1980</strong>
+                    </div>
+                </article>
+                <article class="destination-card">
+                    <h3>Lisbon Riverside Charm itinerary</h3>
+                    <p>Colorful trams, fado nights, and golden sunsets along the Tagus River in Portugal’s soulful capital.</p>
+                    <div class="chip-row">
+                        <span class="chip">Alfama district</span>
+                        <span class="chip">Riverside views</span>
+                        <span class="chip">Local music</span>
+                    </div>
+                    <div class="price-row">
+                        <span>5 nights</span>
+                        <strong>$1760</strong>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- SECTION 3 -->
+        <section class="section" id="destinations">
+            <div class="section-heading">
+                <p class="eyebrow">Destinations</p>
+                <h2>Explore places that match your travel mood.</h2>
+                <p>Choose wellness retreats, cultural layers, or natural escapes — each destination designed to inspire
+                    and refresh.</p>
+            </div>
+            <div class="destination-showcase">
+                <article class="destination-spotlight">
+                    <span class="destination-badge">Romance</span>
+                    <h3>Santorini Sunset Escape</h3>
+                    <p>Whitewashed villages, cliffside views, and unforgettable sunsets over the Aegean Sea.</p>
+                    <div class="chip-row">
+                        <span class="chip">Caldera views</span>
+                        <span class="chip">Wine tasting</span>
+                        <span class="chip">Seaside dinners</span>
+                    </div>
+                    <div class="price-row">
+                        <span>Starting from</span>
+                        <strong>$2,350</strong>
+                    </div>
+                </article>
+                <article class="destination-spotlight">
+                    <span class="destination-badge">Culture</span>
+                    <h3>Kyoto Zen Path</h3>
+                    <p>Ancient temples, serene gardens, and the timeless beauty of Japan’s cultural capital.</p>
+                    <div class="chip-row">
+                        <span class="chip">Tea ceremonies</span>
+                        <span class="chip">Historic shrines</span>
+                        <span class="chip">Cherry blossoms</span>
+                    </div>
+                    <div class="price-row">
+                        <span>Starting from</span>
+                        <strong>$2,040</strong>
+                    </div>
+                </article>
+                <article class="destination-spotlight">
+                    <span class="destination-badge">Nature</span>
+                    <h3>Amalfi Coast Glow</h3>
+                    <p>Dramatic cliffs, colorful seaside towns, and Mediterranean charm along Italy’s famous coast.</p>
+                    <div class="chip-row">
+                        <span class="chip">Coastal drives</span>
+                        <span class="chip">Seafood feasts</span>
+                        <span class="chip">Boat tours</span>
+                    </div>
+                    <div class="price-row">
+                        <span>Starting from</span>
+                        <strong>$2,280</strong>
+                    </div>
+                </article>
+                <article class="destination-spotlight">
+                    <span class="destination-badge">Adventure</span>
+                    <h3>Machu Picchu Horizon</h3>
+                    <p>Sacred Incan ruins, mountain treks, and breathtaking views high in the Andes.</p>
+                    <div class="chip-row">
+                        <span class="chip">Historic citadel</span>
+                        <span class="chip">Scenic hikes</span>
+                        <span class="chip">Cultural heritage</span>
+                    </div>
+                    <div class="price-row">
+                        <span>Starting from</span>
+                        <strong>$2,500</strong>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <!-- SECTION 4 -->
+        <section class="section planner-section">
+            <div class="planner-panel">
+                <div class="section-heading">
+                    <p class="eyebrow">Travel pillars</p>
+                    <h2>Every journey rests on three essentials: comfort, culture, and discovery.</h2>
+                    <p>Our planning keeps the dream alive while guiding the details — pacing, timing, and budget — so
+                        the adventure feels effortless.</p>
+                </div>
+                <div class="feature-list">
+                    <article class="feature-item">
+                        <h3>Smart pacing</h3>
+                        <p>Breathing space between highlights ensures the trip feels rich, not rushed.</p>
+                    </article>
+                    <article class="feature-item">
+                        <h3>Clear details</h3>
+                        <p>Arrival times, transfers, and stay styles are transparent before you book.</p>
+                    </article>
+                </div>
+            </div>
+
+            <aside class="itinerary-card">
+                <p class="eyebrow">Live trip builder</p>
+                <h3>Your sample travel profile</h3>
+                <ul class="summary-list">
+                    <li class="builder-row"><span>Preferred style</span><strong>Balanced</strong></li>
+                    <li class="builder-row"><span>Ideal duration</span><strong>7 nights</strong></li>
+                    <li class="builder-row"><span>Favorite season</span><strong>Late spring</strong>
+                    </li>
+                    <li class="builder-row"><span>Budget range</span><strong>$1,800 - $2,400</strong>
+                    </li>
+                </ul>
+                <div class="plan-total">
+                    <span>Total comfort score</span>
+                    <strong>92/100</strong>
+                </div>
+                <div class="button-row">
+                    <a class="primary-button" href="booking.html">Book this style</a>
+                </div>
+            </aside>
+        </section>
+        <!-- SECTION 5 -->
+        <section class="section two-column">
+            <div class="testimonial-shell">
+                <div class="section-heading">
+                    <p class="eyebrow">Traveler voices </p>
+                    <h2>Journeys are remembered not just by the places, but by how they felt.</h2>
+                    <p>Real traveler quotes rotate automatically, keeping the page alive with authentic stories — fresh,
+                        inspiring, and never crowded.</p>
+                </div>
+
+                <article class="testimonial-card" id="testimonial-card">
+                    <span class="testimonial-mark">"</span>
+                    <p class="testimonial-quote" id="testimonial-quote">Loading traveler story...</p>
+                    <div class="testimonial-meta">
+                        <strong id="testimonial-name">Guest</strong>
+                        <span id="testimonial-trip">Signature route</span>
+                    </div>
+                </article>
+
+                <div class="button-row">
+                    <button class="ghost-button" id="prev-testimonial" type="button">Previous</button>
+                    <button class="primary-button" id="next-testimonial" type="button">Next story</button>
+                </div>
+            </div>
+
+            <div>
+                <div class="section-heading">
+                    <p class="eyebrow">Gallery</p>
+                    <h2>Memories are shaped by the journeys we take.</h2>
+                    <p>This gallery features photos from our own travels, paired with destination captions, so every
+                        image feels authentic and personal.</p>
+                </div>
+                <div class="gallery-grid gallery-grid--home" id="gallery-grid"></div>
+                <div class="button-row">
+                    <a class="primary-button" href="gallery.html">Open Full Gallery</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer__inner">
+            <p>Designed for travelers who want clarity, confidence, and a memorable route.</p>
+            <div class="footer__links">
+                <a href="index.html">Home</a>
+                <a href="booking.html">Booking</a>
+                <a href="contact.html">Contact Us</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="login.html">Sign In</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
